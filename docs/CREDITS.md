@@ -6,7 +6,8 @@
 |---|---|---|---|
 | itel Mobile logo (2023) | `assets/itel-logo.svg` | [Wikimedia Commons — Itel Mobile logo 2023.svg](https://commons.wikimedia.org/wiki/File:Itel_Mobile_logo_2023.svg), originally from [itel-life.com](https://www.itel-life.com/) | Simple text/geometry logo, public domain on Commons; **itel is a trademark of itel Mobile Limited** |
 | Android robot | `assets/android-logo.svg` | [Wikimedia Commons — Android robot.svg](https://commons.wikimedia.org/wiki/File:Android_robot.svg) (Android Open Source Project) | AOSP asset; **Android is a trademark of Google LLC** |
-| Magisk logo | `assets/root-logo.png` | [topjohnwu/Magisk — docs/images/logo.png](https://github.com/topjohnwu/Magisk/blob/master/docs/images/logo.png) | Magisk project; GPL-3.0 project assets |
+| Magisk icon | `assets/root-icon.png` | [Wikimedia Commons — Magisk Logo.png](https://commons.wikimedia.org/wiki/File:Magisk_Logo.png) (316×316 square icon) | Magisk project; GPL-3.0 project assets |
+| Animated floating icons | `assets/floating-logos.svg` | Built from the three original assets above | Transparent SMIL animation; original composition |
 
 The logos are included as unmodified originals for identification/educational purposes. Trademark rights remain with their respective owners. This project is not affiliated with, endorsed by, or sponsored by itel Mobile, Google, or the Magisk project.
 

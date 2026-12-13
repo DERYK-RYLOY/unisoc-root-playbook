@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="POSTER.svg" alt="itel · Android · Magisk — Unisoc Root Playbook" width="100%">
+  <img src="assets/floating-logos.svg" alt="Floating itel, Android and Magisk root icons" width="720">
 </p>
 
 <h1 align="center">Unisoc / Spreadtrum Root Playbook</h1>
@@ -36,13 +36,14 @@ The reason this deserves a dedicated playbook: **the usual Android root advice d
 
 ## The three official assets
 
-The banner above is assembled from the genuine, unmodified logos:
+The floating icons above are the genuine, unmodified logos — no frame, no background, just the three cutouts drifting in a gentle loop:
 
 | Asset | File | Origin |
 |---|---|---|
 | itel logo | [`assets/itel-logo.svg`](assets/itel-logo.svg) | itel Mobile 2023 logo, sourced from itel-life.com via Wikimedia Commons (public-domain text logo) |
 | Android robot | [`assets/android-logo.svg`](assets/android-logo.svg) | Android Open Source Project robot, Wikimedia Commons |
-| Root / Magisk logo | [`assets/root-logo.png`](assets/root-logo.png) | Official Magisk logo from `topjohnwu/Magisk` (`docs/images/logo.png`) |
+| Root / Magisk icon | [`assets/root-icon.png`](assets/root-icon.png) | Official square Magisk icon, Wikimedia Commons |
+| Animated composition | [`assets/floating-logos.svg`](assets/floating-logos.svg) | Transparent, looping animation built from the three originals |
 
 Attribution and license details are in [`docs/CREDITS.md`](docs/CREDITS.md).
 
