@@ -308,6 +308,13 @@ Unlocking wipes user data. The phone boots into the setup wizard, and **USB debu
 3. Settings → Developer options → **USB debugging ON** (and OEM unlocking again, for completeness).
 4. Leave the phone plugged in with the same data cable.
 
+The wipe also removes user-installed apps. If a dialer or messaging app was
+installed from Play/F-Droid before the unlock, it is gone now. This ROM has no
+stock `DIAL` activity of its own, so the calling app must be reinstalled after
+ADB returns. The debloat playbook documents the full recovery, including the
+Transsion broadcast gate that can block SMS to a third-party replacement:
+[`docs/07-comms-recovery.md`](../itel-a665l-debloat-playbook/docs/07-comms-recovery.md).
+
 Verify:
 
 ```powershell
@@ -654,6 +661,8 @@ If the phone will not boot after a write, it is almost certainly still reachable
 | `magisk --sqlite` → Accessed denied | CLI gated to app UID | Use the app UI |
 | `com.hoffnung` overlay prompt blocks app | Third-party overlay manager | `am force-stop com.hoffnung`, relaunch Magisk |
 | Screen locks while driving UI | Idle timeout | `input keyevent 26` then `82`, continue |
+| Dialer missing after unlock | Wipe removed a user-installed dialer | Install Fossify Phone and set the DIALER role holder |
+| SMS codes never arrive | Transsion `Griffin/ComponentManager` drops `SMS_DELIVER` to third-party apps | Promote the SMS app to `/system/priv-app` with a Magisk module; see the debloat playbook's `docs/07-comms-recovery.md` |
 
 Full details in [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md).
 
